@@ -2,3 +2,6 @@ First time using a WordPress site seems daunting for the new user, but writing y
 # How To Publish Your Free Blog On Wordpress.Com 
 you need to type wordpress.com on your browser and you land on wordpress.com website and can start your blogging career. If you are done with that, note these steps to create your first blog.
 1. **Select, start your website on WordPress.com** main page or simply, select **Get Started** on extreme top right corner.
+![WordPress site](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(58).png)
+2. **Create Your Free Wordpress.com account ** you need to enter your valid email address.
+pick a unique 
