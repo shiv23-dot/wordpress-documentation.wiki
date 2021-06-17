@@ -17,6 +17,8 @@ Once your site is created, the first thing you have to do is to confirm your ema
 5. Below you see is the **Dashboard** where you will manage your website and write your Blog. This is where you will manage your site setup, blog's pages, Media, Comments, Feedback, Appearance, etc.
 ![dashboard](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(61).png)
 6. Now under the section **Post** you can write, edit, view your first blog 
+![post](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(62).png)
+7. Under the post, click **Add new** and you will get to the page shown below and here you can write your first blog and publish it for your viewers.
 
 
 
