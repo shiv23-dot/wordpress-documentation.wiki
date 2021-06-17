@@ -12,6 +12,10 @@ If you previously have your Google account or Apple account then you can simply 
 ![domain name](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(59).png)
 So, when you scroll down you see various options for your domain name. It is having both free and paid ones in the list. Just select free one, to be precise the free domain name will end with Wordpress.com at last. You can find free one on a top of suggested domain name or at last.
 4. Now, select **Start with a Free site** 
+![start with a free site](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(60).png)
+Once your site is created, the first thing you have to do is to confirm your email address by clicking on the link WordPress sent you. Open the email and select **Click here to confirm now**. You will be greeted with an email and few "getting started" steps WordPress suggests. 
+5. Below you see is the **Dashboard** where you will manage your website and write your Blog. This is where you will manage your site setup, blog's pages, Media, Comments, Feedback, Appearance, etc.
+
 
 
 
