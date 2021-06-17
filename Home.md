@@ -6,4 +6,8 @@ you need to type wordpress.com on your browser and you land on wordpress.com web
 2. **Create Your Free Wordpress.com account** you need to enter your valid email address.
 pick a unique Password. and it should be as unique as your email address. You can note your password on your notes or in a diary incase you think you can forget that in future.
 Now, after filling that above two text boxes, select **Create your account**.
+![create your account](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(57).png)
+If you previously have your Google account or Apple account then you can simply select it to speed up the process.
+3. Now, you need to choose your site's **Domain Name**. Choose a domain name that reflects your blog content as your visitor will see this when searching for your blog.
+
 
