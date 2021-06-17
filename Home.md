@@ -3,5 +3,7 @@ First time using a WordPress site seems daunting for the new user, but writing y
 you need to type wordpress.com on your browser and you land on wordpress.com website and can start your blogging career. If you are done with that, note these steps to create your first blog.
 1. **Select, start your website on WordPress.com** main page or simply, select **Get Started** on extreme top right corner.
 ![WordPress site](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(58).png)
-2. **Create Your Free Wordpress.com account ** you need to enter your valid email address.
-pick a unique 
+2. **Create Your Free Wordpress.com account** you need to enter your valid email address.
+pick a unique Password. and it should be as unique as your email address. You can note your password on your notes or in a diary incase you think you can forget that in future.
+Now, after filling that above two text boxes, select **Create your account**.
+
