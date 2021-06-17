@@ -15,6 +15,8 @@ So, when you scroll down you see various options for your domain name. It is hav
 ![start with a free site](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(60).png)
 Once your site is created, the first thing you have to do is to confirm your email address by clicking on the link WordPress sent you. Open the email and select **Click here to confirm now**. You will be greeted with an email and few "getting started" steps WordPress suggests. 
 5. Below you see is the **Dashboard** where you will manage your website and write your Blog. This is where you will manage your site setup, blog's pages, Media, Comments, Feedback, Appearance, etc.
+![dashboard](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(61).png)
+6. Now under the section **Post** you can write, edit, view your first blog 
 
 
 
