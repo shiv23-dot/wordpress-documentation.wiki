@@ -21,7 +21,7 @@ Once your site is created, the first thing you have to do is to confirm your ema
 7. Under the post, click **Add new** and you will get to the page shown below and here you can write your first blog and publish it for your viewers.
 ![add new](https://github.com/shiv23-dot/wordpress-documentation/blob/main/Screenshot%20(63).png)
 Lastly, It is suggested that, you take your time to discover your dashboard and don't be afraid to use various tools and Features available for customizing your blog.
-to kickstart your blogging journey, please visit[WordPress website](https://wordpress.com/create-website/)
+to kickstart your blogging journey, please visit [WordPress website](https://wordpress.com/create-website/)
 
 
 
